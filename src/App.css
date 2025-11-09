@@ -1,0 +1,18 @@
+/* Light theme (default) */
+:root {
+  --bg-color: #ffffff;   /* white background */
+  --text-color: #000000; /* black text */
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --bg-color: #1e1e2f;   /* <-- your custom dark color */
+  --text-color: #f5f5f5; /* light text */
+}
+
+/* Apply to body */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background 0.3s, color 0.3s;
+}
