@@ -1,6 +1,7 @@
 import React from 'react';
 import { useEffect, useState } from "react";
 import { NavLink } from 'react-router';
+import "../Header/Header.css"
 
 const Header = () => {
 
@@ -18,7 +19,7 @@ const Header = () => {
 
     return (
         <div>
-            <div className="navbar w-11/12 m-auto">
+            <div className="navbar w-11/12 m-auto border-b-2 border-green-300">
   <div className="navbar-start">
     <div className="dropdown">
       <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -26,13 +27,13 @@ const Header = () => {
       </div>
       <ul
         tabIndex="-1"
-        className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        className="menu menu-sm dropdown-content bg-base-100  rounded-box z-1 mt-3 w-52 p-2 shadow">
         <NavLink to="/" ><li>Home</li></NavLink>
         <NavLink to="/Courses" ><li>Courses</li></NavLink>
         <NavLink to="/Dashboard" ><li>Dashboard</li></NavLink>
       </ul>
     </div>
-    <a className="btn text-green-400 btn-ghost text-xl">NextLearn</a>
+    <a href='/' className=" text-green-400 font-semibold text-xl">NextLearn</a>
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1">
@@ -42,7 +43,8 @@ const Header = () => {
     </ul>
   </div>
   <div className="navbar-end flex items-center gap-2">
-    <button onClick={toggleTheme} className="btn btn-circle"> {theme === "light" ? "🌞" : "🌙"} </button>
+
+    <button onClick={toggleTheme} className="btn btn-success btn-outline border-0 btn-circle"> {theme === "light" ? "🌞" : "🌙"} </button>
     <button className="btn btn-outline btn-success">Login/Logout</button>
   </div>
 </div>
