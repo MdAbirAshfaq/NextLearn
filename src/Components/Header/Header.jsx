@@ -19,7 +19,7 @@ const Header = () => {
 
     return (
         <div>
-            <div className="navbar w-11/12 m-auto border-b-2 border-green-300">
+            <div className="navbar w-11/12 m-auto border-b-2 border-green-400">
   <div className="navbar-start">
     <div className="dropdown">
       <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
