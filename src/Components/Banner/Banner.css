@@ -1,6 +1,40 @@
-/* .bg{
-    background-image: url(https://i.ibb.co/BVGq7LSr/istockphoto-1751224125-2048x2048.jpg);
-    background-size: cover;
-    height: 400px;
-    opacit
-} */
+@media screen and (max-width: 600px) {
+    .title{
+        font-size: 35px;
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 10px;
+    }
+    .subtitle{
+        font-size: 16px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .img{
+        width: full;
+        height: 300px;
+    }
+    .main-div{
+        flex-direction: column;
+    }
+.hidden{
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
