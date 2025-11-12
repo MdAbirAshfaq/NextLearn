@@ -1,0 +1,52 @@
+@media screen and (max-width: 1200px) {
+    .flex2-div{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+    .CU-div{
+        width: 280px;
+        margin: 0 auto;
+        height: 380px;
+        margin-bottom: 30px;
+    }
+
+
+
+}
+
+
+
+@media screen and (max-width: 600px) {
+    .flex2-div{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+    .CU-div{
+        width: 230px;
+        margin: 0 auto;
+        height: 380px;
+        margin-bottom: 20px;
+    }
+    .title3{
+        font-size: 35px;
+    }
+    .info1{
+        font-size: 25px;
+    }
+    .info2{
+        font-size: 20px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
