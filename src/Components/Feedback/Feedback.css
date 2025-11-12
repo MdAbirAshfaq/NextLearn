@@ -14,4 +14,21 @@
         margin-top: 10px;
         font-size: 15px;
     }
+    .hidden2{
+        display: none;
+    }
+}
+
+
+
+.card-div {
+    background-color: var(--card-bg-color);
+}
+
+[data-theme="light"] {
+    --card-bg-color: oklch(96.2% 0.044 156.743);
+}
+
+[data-theme="dark"] {
+    --card-bg-color: #1f2937; /* or any dark color you prefer */
 }
