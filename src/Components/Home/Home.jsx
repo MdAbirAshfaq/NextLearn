@@ -9,9 +9,9 @@ const Home = () => {
     return (
         <div>
             <Banner></Banner>
-            <Badge></Badge>
             <Instructor></Instructor>
             <Feedback></Feedback>
+            <Badge></Badge>
         </div>
     );
 };
