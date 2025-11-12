@@ -1,0 +1,17 @@
+@media screen and (max-width: 600px) {
+    .feed-div{
+        flex-direction: column;
+    }
+    .card-div{
+        margin: 0 auto;
+        margin-bottom: 20px;
+    }
+    .feed-title{
+        font-size: 33px;
+        margin-top: 50px;
+    }
+    .feed-subtitle{
+        margin-top: 10px;
+        font-size: 15px;
+    }
+}
