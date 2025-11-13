@@ -1,6 +1,6 @@
 import React from 'react';
 import { useEffect, useState } from "react";
-import { NavLink } from 'react-router';
+import { Link, NavLink } from 'react-router';
 import "../Header/Header.css"
 
 const Header = () => {
@@ -45,7 +45,7 @@ const Header = () => {
   <div className="navbar-end flex items-center gap-2">
 
     <button onClick={toggleTheme} className="btn btn-success btn-outline border-0 btn-circle"> {theme === "light" ? "🌞" : "🌙"} </button>
-    <button className="btn btn-outline btn-success">Login/Logout</button>
+    <Link to={`/Login`}><button className="btn btn-outline btn-success">Login/Logout</button></Link>
   </div>
 </div>
         </div>
@@ -53,3 +53,6 @@ const Header = () => {
 };
 
 export default Header;
+
+
+

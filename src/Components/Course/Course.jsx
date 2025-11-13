@@ -6,7 +6,7 @@ const Course = ({dataDetails}) => {
     const {id, image, courseName, courseTag, duration, rating, price} = dataDetails
     return (
         <div>
-            <div className="card bg-base-100 w-[350px] course-div1 course-div2 m-auto mt-[50px] mb-[50px] h-[380px] shadow-lg ">
+            <div className="card bg-base-100 w-[350px] course-div1 course-div2 m-auto  mt-[50px] h-[380px] shadow-lg ">
   <figure>
     <img className='rounded-lg mt-[30px]'
       src={dataDetails.image}

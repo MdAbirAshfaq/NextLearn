@@ -1,17 +1,28 @@
 import React from 'react';
+import { Link } from 'react-router';
+import AddCourse from '../../Pages/AddCourse/AddCourse';
 
 const Dashboard = () => {
     return (
         <div className='w-1/2 m-auto'>
-            <div className='flex justify-between mt-5'>
+            <div className='flex justify-between mt-5 mb-6 '>
                 <div className='border w-54 h-47 content-center border-gray-500 rounded-lg p-5'>
-                    <p className='text-center'>My enrolled <br /> course</p>
+                    <div className='text-center my-3'>
+                    <i className='' class="fa-solid fa-check fa-2xl"></i>
+                    </div>
+                     <Link to={`/MyCourse`} ><p className='text-center text-2xl hover:text-green-400'>My enrolled <br /> course</p></Link>
                 </div>
                 <div className='border w-54 h-47 content-center border-gray-500 rounded-lg p-5'>
-                    <p className='text-center'>My enrolled <br /> course</p>
+                    <div className='text-center my-3'>
+                        <i class="fa-solid fa-plus fa-2xl"></i>
+                    </div>
+                    <Link to={`/AddCourse`}><p className='text-center text-2xl hover:text-green-400'>Add course</p></Link>
                 </div>
                 <div className='border w-54 h-47 content-center border-gray-500 rounded-lg p-5'>
-                    <p className='text-center'>My enrolled <br /> course</p>
+                    <div className='text-center my-3'>
+                        <i class="fa-solid fa-address-book fa-2xl"></i>
+                    </div> 
+                    <Link to={`/AddedCourse`} ><p className='text-center text-2xl hover:text-green-400'>My added <br /> course</p></Link>
                 </div>
     
             </div>
