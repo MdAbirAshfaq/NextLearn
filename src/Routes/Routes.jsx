@@ -10,6 +10,8 @@ import AddedCourse from '../Pages/AddedCourse/AddedCourse';
 import AddCourse from '../Pages/AddCourse/AddCourse';
 import Register from '../Pages/LogIn/Login';
 import Login from '../Pages/register/Register';
+import Error from '../Components/Error/Error';
+import PrivateRoute from '../Components/PrivateRoute/PrivateRoute';
 
 export const router = createBrowserRouter([
   {
@@ -25,7 +27,7 @@ export const router = createBrowserRouter([
         {
             path: "/Courses",
             loader: ()=> fetch('course.json'),
-            Component: Courses,
+            element: (  <PrivateRoute> <Courses /> </PrivateRoute>)
         },
         {
             path: "/Dashboard",
@@ -33,7 +35,7 @@ export const router = createBrowserRouter([
         },
         {
           path: "/MyCourse",
-          Component: MyCourse
+          element: (<PrivateRoute><MyCourse /></PrivateRoute>)
         },
         {
           path: "/AddedCourse",

@@ -1,0 +1,19 @@
+@media screen and (max-width: 1200px) {
+    .dash-div{
+        width: 800px;
+        height: 300px;
+        margin-top: 150px;
+    }
+}
+
+
+@media screen and (max-width:600px) {
+    .dash-div1{
+        width: 500px;
+    }
+    .dash-div2{
+        width: 480px;
+        
+    }
+
+}
