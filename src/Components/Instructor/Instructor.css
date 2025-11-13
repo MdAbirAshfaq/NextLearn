@@ -12,3 +12,27 @@
         margin-bottom: 30px;
     }
 }
+
+.feed-subtitle{
+    color: var(--color);
+}
+[data-theme="light"] {
+    --color: white;
+}
+
+[data-theme="dark"] {
+    --color: white;
+}
+
+
+.card-div220 {
+    background-color: var(--card-b-color);
+}
+
+[data-theme="light"] {
+    --card-b-color: white;
+}
+
+[data-theme="dark"] {
+    --card-b-color: #1f2937;
+}

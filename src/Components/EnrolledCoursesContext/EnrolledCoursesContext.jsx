@@ -1,8 +1,6 @@
 import React, { createContext, useState, useEffect } from 'react';
-
 import { useAuthState } from 'react-firebase-hooks/auth';
 import { auth } from '../../Firebase/Firebase.config';
-
 export const EnrolledCoursesContext = createContext();
 
 export const EnrolledCoursesProvider = ({ children }) => {

@@ -1,9 +1,7 @@
 import React, { useContext } from "react";
 import "../Course/Course.css";
-
 import { toast } from "react-toastify";
 import { EnrolledCoursesContext } from "../EnrolledCoursesContext/EnrolledCoursesContext";
-
 const Course = ({ dataDetails }) => {
   const { id, image, courseName, courseTag, duration, rating, price } = dataDetails;
   const { enrollCourse } = useContext(EnrolledCoursesContext);
@@ -22,7 +20,7 @@ const Course = ({ dataDetails }) => {
   return (
     <div>
       {/* Course Card */}
-      <div className="card bg-base-100 w-[350px] course-div1 course-div2 m-auto mt-[50px] h-[380px] shadow-lg">
+      <div className="card bg-base-100 w-[350px] course-div1 course-div2 m-auto mt-[50px] h-[380px] card-div220 shadow-lg">
         <figure>
           <img className="rounded-lg mt-[30px]" src={image} alt={courseName} />
         </figure>
