@@ -1,16 +1,50 @@
-# React + Vite
+# 🌐 App Name
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+NextLearn
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📝 Description
 
-## React Compiler
+This is a responsive web application built with **React.js**. I tried my best to code it.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The app demonstrates:
 
-## Expanding the ESLint configuration
+- Responsive design using CSS media queries
+- Client-side routing with React Router
+- Modular code with reusable components
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+---
+
+## 🚀 Technologies Used
+
+Here’s a breakdown of the technologies and tools used in the project:
+
+### 🧱 Core Stack
+
+- **React.js** – Component-based JavaScript library for building UIs
+- **React Router DOM** – For client-side routing and navigation
+- **JavaScript (ES6+)** – Application logic and modern features
+- **HTML5 & CSS3** – Semantics and styling
+- **Firebase** – Authentication
+
+### 🎨 Styling
+
+- **Tailwind CSS** – Utility-first CSS framework for rapid UI development
+- **DaisyUI** – Tailwind component library for pre-styled UI elements
+- **Google Font** – Font
+
+
+
+### 🔔 Notifications
+
+- **React Toastify** – For non-intrusive toast notifications
+
+### 🧰 Other Tools
+
+- **VS Code** – Recommended development environment
+- **npm** – For managing dependencies
+- **Git** – Version control
+
+---
