@@ -13,7 +13,7 @@ const Home = () => {
             <ChooseUS></ChooseUS>
             <Instructor></Instructor>
             <Feedback></Feedback>
-            <Badge></Badge>
+            {/* <Badge></Badge> */}
         </div>
     );
 };

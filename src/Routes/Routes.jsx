@@ -19,6 +19,7 @@ export const router = createBrowserRouter([
         },
         {
             path: "/Courses",
+            loader: ()=> fetch('course.json'),
             Component: Courses,
         },
         {

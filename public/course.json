@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.ibb.co/fY17Kpv6/digital.png",
+    "courseTag": "Web Development",
+    "courseName": "Full Stack Web Development Bootcamp",
+    "duration": "12 weeks",
+    "rating": 4.8,
+    "price": 199.99
+  },
+  {
+    "id": 2,
+    "image": "https://i.ibb.co/mCZn6Vz3/6639be00b69b51715060224.png",
+    "courseTag": "Data Science",
+    "courseName": "Python for Data Science and Machine Learning",
+    "duration": "8 weeks",
+    "rating": 4.7,
+    "price": 149.99
+  },
+  {
+    "id": 3,
+    "image": "https://i.ibb.co/RkNDTz9w/665c37797eb551717319545.png",
+    "courseTag": "Graphic Design",
+    "courseName": "Adobe Photoshop Essentials for Beginners",
+    "duration": "5 weeks",
+    "rating": 4.6,
+    "price": 89.99
+  },
+  {
+    "id": 4,
+    "image": "https://i.ibb.co/vxsRT9sw/665c3a471823b1717320263.png",
+    "courseTag": "Finance",
+    "courseName": "Personal Finance & Investment Strategies",
+    "duration": "4 weeks",
+    "rating": 4.6,
+    "price": 99.99
+  },
+  {
+    "id": 5,
+    "image": "https://i.ibb.co/bRgb0g5x/665c37a3d28d41717319587.png",
+    "courseTag": "Cybersecurity",
+    "courseName": "Introduction to Ethical Hacking",
+    "duration": "10 weeks",
+    "rating": 4.5,
+    "price": 179.99
+  },
+  {
+    "id": 6,
+    "image": "https://i.ibb.co/b5JK4wrF/665c3cf15b5fa1717320945.png",
+    "courseTag": "Mobile Development",
+    "courseName": "Build Android Apps with Kotlin",
+    "duration": "7 weeks",
+    "rating": 4.4,
+    "price": 139.99
+  },
+  {
+    "id": 7,
+    "image": "https://i.ibb.co/kZc483C/665c3c32b55711717320754.png",
+    "courseTag": "AI & Machine Learning",
+    "courseName": "Deep Learning with TensorFlow",
+    "duration": "9 weeks",
+    "rating": 4.8,
+    "price": 199.99
+  },
+  {
+    "id": 8,
+    "image": "https://i.ibb.co/rf61Wyv1/665c3b8bdcdaa1717320587.png",
+    "courseTag": "Cloud Computing",
+    "courseName": "AWS Certified Solutions Architect",
+    "duration": "6 weeks",
+    "rating": 4.7,
+    "price": 159.99
+  },
+  {
+    "id": 9,
+    "image": "https://i.ibb.co/nMfn197h/665c439c368bb1717322652.png",
+    "courseTag": "Marketing",
+    "courseName": "Digital Marketing Masterclass",
+    "duration": "6 weeks",
+    "rating": 4.9,
+    "price": 129.99
+  },
+  {
+    "id": 10,
+    "image": "https://i.ibb.co/xpXYXG8/web-dev.png",
+    "courseTag": "Language Learning",
+    "courseName": "Spanish for Beginners",
+    "duration": "8 weeks",
+    "rating": 4.3,
+    "price": 79.99
+  }
+]
