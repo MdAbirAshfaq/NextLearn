@@ -1,0 +1,11 @@
+@media screen and (max-width: 1200px) {
+    .grid-div{
+        grid-template-columns: repeat(3,1fr);
+    }   
+}
+
+@media screen and (max-width: 600px) {
+    .grid-div1{
+        grid-template-columns: repeat(2,1fr);
+    }
+}

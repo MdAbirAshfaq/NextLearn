@@ -1,0 +1,13 @@
+@media screen and (max-width: 1200px) {
+    .course-div1{
+        width: 300px;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .course-div2{
+        width: 220px;
+        height: 300px;
+    }
+}
