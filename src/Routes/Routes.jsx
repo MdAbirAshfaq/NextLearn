@@ -45,11 +45,11 @@ export const router = createBrowserRouter([
         },
         {
           path: "/Register",
-          Component: Register
+          Component: Login
         },
         {
           path: "/Login",
-          Component: Login
+          Component: Register
         }
 
 

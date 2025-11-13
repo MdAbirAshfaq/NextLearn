@@ -45,7 +45,7 @@ const Header = () => {
   <div className="navbar-end flex items-center gap-2">
 
     <button onClick={toggleTheme} className="btn btn-success btn-outline border-0 btn-circle"> {theme === "light" ? "🌞" : "🌙"} </button>
-    <Link to={`/Login`}><button className="btn btn-outline btn-success">Login/Logout</button></Link>
+    <Link to={`/Register`}><button className="btn btn-outline btn-success">Login/Logout</button></Link>
   </div>
 </div>
         </div>
